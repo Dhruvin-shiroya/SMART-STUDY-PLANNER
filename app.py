@@ -56,7 +56,7 @@ def generate_plan(subjects, hours):
 # -------------------------------
 # DISPLAY PLAN
 
-if st.button("🚀 Generate Plan"):
+if st.button(" Generate Plan"):
     plan = generate_plan(selected_subjects, hours)
 
     if not plan:
@@ -104,14 +104,14 @@ current_hour = datetime.datetime.now().hour
 st.info(f"Current Time: {current_hour}:00")
 
 if 9 <= current_hour <= 18:
-    st.warning("📢 It's study time! Stay focused 💪")
+    st.warning(" It's study time! Stay focused ")
 else:
-    st.success("😴 Rest time. Recharge yourself!")
+    st.success(" Rest time. Recharge yourself!")
 
 # -------------------------------
 # SIMPLE AI STUDY TIPS
 
-st.subheader("🤖 Study Tips")
+st.subheader("Study Tips")
 
 if st.button("Get Tips"):
     tips = [
@@ -123,7 +123,7 @@ if st.button("Get Tips"):
     ]
 
     for tip in tips:
-        st.write("👉", tip)
+        st.write("->", tip)
 
 
 
